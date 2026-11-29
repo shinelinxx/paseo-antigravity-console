@@ -2,6 +2,11 @@
 
 [English](README.md) | 简体中文
 
+> [!WARNING]
+> **归档提示与免责声明**
+> - 本 Fork 仓库已停止维护，现有用户请参考 [MIGRATION.md](MIGRATION.md) 迁移回原作者官方仓库 [`Kel077/paseo-antigravity-console`](https://github.com/Kel077/paseo-antigravity-console)。
+> - **风险自担**：根据 Google 官方 [Antigravity FAQ](https://antigravity.google/docs/faq) 与 [antigravity-cli#1493](https://github.com/google-antigravity/antigravity-cli/issues/1493)（亦见 [getpaseo/paseo#10953](https://github.com/getpaseo/paseo/pull/10953)），通过第三方应用调用 `agy -p` / `agy acp` 或轮换多个消费级 Google AI 账号不受消费者套餐条款支持，可能导致账号被标记、受限或封禁。本仓库按「现状（AS IS）」提供，不作任何保证，使用本插件或脚本产生的一切账号及合规风险均由用户自行承担。
+
 为 [Paseo](https://paseo.sh) 内置 Antigravity Provider 提供多账号管理、模型感知自动故障切换、配额与 API 成本分析、子 Agent 检视、交互式提问卡片以及 Orchestrator 模型编排控制。
 
 支持 Paseo 桌面端、Web 端与移动端（iOS / Android），内置英文与简体中文（`zh-CN`）双语界面。

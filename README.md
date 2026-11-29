@@ -2,6 +2,11 @@
 
 English | [简体中文](README.zh-CN.md)
 
+> [!WARNING]
+> **Archived Fork & Risk Disclaimer**
+> - This fork is no longer actively maintained. Existing users can follow [MIGRATION.md](MIGRATION.md) to migrate back to the upstream repository [`Kel077/paseo-antigravity-console`](https://github.com/Kel077/paseo-antigravity-console).
+> - **Use at your own risk**: According to Google's [Antigravity FAQ](https://antigravity.google/docs/faq) and [antigravity-cli#1493](https://github.com/google-antigravity/antigravity-cli/issues/1493) (also cited in [getpaseo/paseo#10953](https://github.com/getpaseo/paseo/pull/10953)), invoking `agy -p` / `agy acp` from third-party applications or rotating multiple consumer Google AI accounts is not supported under consumer plans and may result in account flagging, suspension, or termination. This repository is provided "as is" without warranty of any kind; you assume all risks associated with using it.
+
 Multi-account management, model-aware automatic fallback, quota and API cost analytics, subagent inspection, interactive question cards, and Orchestrator model control for [Paseo](https://paseo.sh)'s built-in Antigravity provider.
 
 Works across Paseo desktop, web, and mobile (iOS & Android), with English and Simplified Chinese (`zh-CN`) localization.
