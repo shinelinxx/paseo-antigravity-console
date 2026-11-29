@@ -76,6 +76,8 @@
 
 ## 安装
 
+> 从 `shinelinxx` fork 回迁至官方 `Kel077/paseo-antigravity-console`？请参阅 [MIGRATION.md](MIGRATION.md)。
+
 需要宿主 Daemon 运行 **Paseo `>=0.17.1`** 与 **Antigravity CLI**（`agy` `1.5.13` 及以上；Orchestrator 规划器/执行器设置需要 `1.5.14`）。已在 macOS 宿主机测试通过；客户端界面支持 macOS、Web、iOS 与 Android。
 
 从 Paseo 插件市场（或 Paseo 内 **设置 → 插件**）安装：

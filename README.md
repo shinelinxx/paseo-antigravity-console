@@ -76,6 +76,8 @@ Works across Paseo desktop, web, and mobile (iOS & Android), with English and Si
 
 ## Install
 
+> Migrating from the `shinelinxx` fork back to the official `Kel077/paseo-antigravity-console` repository? See [MIGRATION.md](MIGRATION.md).
+
 Requires **Paseo `>=0.17.1`** and the **Antigravity CLI** (`agy` `1.5.13` or later; Orchestrator planner/executor settings require `1.5.14`) on the daemon host. Tested on macOS daemon hosts; client UI runs on macOS, web, iOS, and Android.
 
 From the Paseo plugin registry (or **Settings → Plugins** inside Paseo):
